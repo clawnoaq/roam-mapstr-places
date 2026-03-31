@@ -1,0 +1,3196 @@
+{
+  "type": "FeatureCollection",
+  "meta": {
+    "total": 113,
+    "last_updated": "2026-03-31",
+    "description": "Ali's personal places — imported from Mapstr + added via Carlos"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.5728645324707,
+          -25.279699325561523
+        ]
+      },
+      "properties": {
+        "name": "Oveja Negra",
+        "address": "Federación Rusa, Asunción, Paraguay",
+        "category": "bakery",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Etablissement sympa. Pain au chocolat, croissant sympa. Le meilleur qu'on a goûté pour l'instant à Asuncion, mais pas non plus on n'est pas à Paris. Pas non plus une folie quoi.\n\nBurger trop salé, le Smash burger. Je recommande pas le Falafel. Le truc vegan Falafel, c'est délicieux et c'est 25 000, c'est pas cher.\n\nSinon c'est un établissement qui est pas très cher. Le quartier est sympa. Voilà, très sympa pour boire un petit café, manger un petit croissant, peut-être un petit brunch. Il y a des oeufs brouillés, pas cher également, voilà. ",
+        "google_maps": "https://www.google.com/maps?q=-25.279699325561523,-57.5728645324707",
+        "apple_maps": "https://maps.apple.com/?ll=-25.279699325561523,-57.5728645324707",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.57792663574219,
+          -25.29131317138672
+        ]
+      },
+      "properties": {
+        "name": "Ottomano Café",
+        "address": "Senador Pierce Long Huey, Asunción, Paraguay",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Café turc très sympa dans villa morra ",
+        "google_maps": "https://www.google.com/maps?q=-25.29131317138672,-57.57792663574219",
+        "apple_maps": "https://maps.apple.com/?ll=-25.29131317138672,-57.57792663574219",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.5786247253418,
+          -25.289777755737305
+        ]
+      },
+      "properties": {
+        "name": "Bosko ~ Café y Coworking",
+        "address": "Mariscal Antonio José de Sucre, Asunción, Paraguay",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Coworking",
+            "color": "#5eb5ff"
+          },
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Pas mal pour travailler mais pas un vrai coworking, pas grand monde et on peut y passer des heures, il fait un peu froid avec la Clim \n\nEspace extérieur sympa pour les saisons où il fait pas trop chaud \n\nDans l’ensemble ok pour bosser, pas trouvé mieux à Asunción pour le moment (mars 2026)",
+        "google_maps": "https://www.google.com/maps?q=-25.289777755737305,-57.5786247253418",
+        "apple_maps": "https://maps.apple.com/?ll=-25.289777755737305,-57.5786247253418",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.57501220703125,
+          -25.288944244384766
+        ]
+      },
+      "properties": {
+        "name": "Pho Noodle Bar by Lucky Seoul",
+        "address": "Doctor Eusebio Lillo Robles, Asunción, Paraguay",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Exceptionnel pho et rouleaux de printemps aux crevettes chers mais délicieux et gros \n\nLe pho est vraiment banger beaucoup de bœuf beaucoup de ciboulette !!",
+        "google_maps": "https://www.google.com/maps?q=-25.288944244384766,-57.57501220703125",
+        "apple_maps": "https://maps.apple.com/?ll=-25.288944244384766,-57.57501220703125",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.575838,
+          -25.287257
+        ]
+      },
+      "properties": {
+        "name": "El Café de Acá",
+        "address": "Doctor Francisco Morra, Asunción, Paraguay",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Sympa pour un café et un jus.\nLe jus de 500ml sont délicieux (pineapple menthe goûte et validé) vraiment ça vaut le coup d’aller goûter \n\nFrench toast ça va c’est pas mal ",
+        "google_maps": "https://www.google.com/maps?q=-25.287257,-57.575838",
+        "apple_maps": "https://maps.apple.com/?ll=-25.287257,-57.575838",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9603394,
+          18.7608857
+        ]
+      },
+      "properties": {
+        "name": "Fernpresso Cafe",
+        "address": "Suthep, Mueang Chiang Mai District, Chiang Mai 50200, Thailand",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Vue sur la piste de décollage à l’étage ",
+        "google_maps": "https://www.google.com/maps?q=18.7608857,98.9603394",
+        "apple_maps": "https://maps.apple.com/?ll=18.7608857,98.9603394",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.96868599999999,
+          18.7987423
+        ]
+      },
+      "properties": {
+        "name": "FOHHIDE",
+        "address": "14/2 ชั้น 5 Nimmana Haeminda Rd Lane 5, Tambon Su Thep, Amphoe Mueang Chiang Mai, Chang Wat Chiang Mai 50200, Thailand",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Rooftop excellent bon café, parfait pour une pause vite fait mais pas pour rester des heures car trop petit ",
+        "google_maps": "https://www.google.com/maps?q=18.7987423,98.96868599999999",
+        "apple_maps": "https://maps.apple.com/?ll=18.7987423,98.96868599999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.5007256,
+          18.285557
+        ]
+      },
+      "properties": {
+        "name": "Hope and grinds",
+        "address": "199 Thanon Tippawan, Tambon Hua Wiang, Muaeng, Chang Wat Lampang 52000, Thaïlande",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Chicken parmesan avec spagheteing sauce tomate excellent !! ",
+        "google_maps": "https://www.google.com/maps?q=18.285557,99.5007256",
+        "apple_maps": "https://maps.apple.com/?ll=18.285557,99.5007256",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.72432,
+          17.92071
+        ]
+      },
+      "properties": {
+        "name": "TeTRIS Cafe สะพานขาวทาชมภู",
+        "address": "1103, Muthi 1, Muet Ka, Doi Tao, Chiang Mai, 50260 Thailande",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Nice café over looking the train track with a rooftop view on the golf and beautiful garden \n\nDecent croissant and good café \n\nNice stop on the way to lampang ",
+        "google_maps": "https://www.google.com/maps?q=17.92071,98.72432",
+        "apple_maps": "https://maps.apple.com/?ll=17.92071,98.72432",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9743592,
+          18.8040029
+        ]
+      },
+      "properties": {
+        "name": "Super Duper",
+        "address": "Taeparak Road, Chang Phueak, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "bar",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Pâtes et steak sympa pas trop cher restau simple ",
+        "google_maps": "https://www.google.com/maps?q=18.8040029,98.9743592",
+        "apple_maps": "https://maps.apple.com/?ll=18.8040029,98.9743592",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.465655,
+          18.29026
+        ]
+      },
+      "properties": {
+        "name": "Butterhead Kitchen & Bake Shop",
+        "address": "80/2 Monkrating Soi 15 Bo Haew, ตำบล บ่อแฮ้ว อำเภอเมืองลำปาง ลำปาง 52100, Thailand",
+        "category": "bar",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          },
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Super ambiance rivière juste devant ! \n\nExcellent burger et smoothie",
+        "google_maps": "https://www.google.com/maps?q=18.29026,99.465655",
+        "apple_maps": "https://maps.apple.com/?ll=18.29026,99.465655",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9705224,
+          18.7984357
+        ]
+      },
+      "properties": {
+        "name": "Maison Chiang Mai (ไม่สน)",
+        "address": "41 Santisuk Soi 5 Tambon Su Thep, Meang, Chang Wat Chiang Mai 50200, Thailand",
+        "category": "bar",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellentes crêpes sucrées, bien pour un dessert \n\nLe hachis Parmentier est pas mal aussi \n\nCrêpes ka prao pas mauvais mais trop salé ça soûle un peu au bout de la moitié ",
+        "google_maps": "https://www.google.com/maps?q=18.7984357,98.9705224",
+        "apple_maps": "https://maps.apple.com/?ll=18.7984357,98.9705224",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.55379,
+          13.73675
+        ]
+      },
+      "properties": {
+        "name": "NK Scooter Rental",
+        "address": "NK Guesthouse, Sukhumvit 4 Alley, Khlong Teoy, Bangkok, Thaïlande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Motorbike rental",
+            "color": "#ed1c21"
+          }
+        ],
+        "comment": "Un peu ghetto au fin fond de nana street mais ouvert 24/24 et pas cher pour un 150cc pour quelques jours \n\nPas de Big bikes",
+        "google_maps": "https://www.google.com/maps?q=13.73675,100.55379",
+        "apple_maps": "https://maps.apple.com/?ll=13.73675,100.55379",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.37907409667969,
+          13.779200553894043
+        ]
+      },
+      "properties": {
+        "name": "SOI Thaifoon",
+        "address": "Sukhumvit Road, Phra Khanong Nuea, Watthana, Bangkok, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Délicieux restau thaï moderne dans ekamai center, cher mais très classe et nourriture thaï un peu occidentalisée, moins grasse etc, excellent !! \n\nBon lieu de date ",
+        "google_maps": "https://www.google.com/maps?q=13.779200553894043,100.37907409667969",
+        "apple_maps": "https://maps.apple.com/?ll=13.779200553894043,100.37907409667969",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5940319,
+          13.7131282
+        ]
+      },
+      "properties": {
+        "name": "Ekkamai Corner",
+        "address": "Sukhumvit Road, Prakanong, Watthana, Bangkok, Thaïlande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Super mall moderne avec que de la nourriture, restaurant sol thaïfoon est excellent le riz au bœuf basilic délicieux ",
+        "google_maps": "https://www.google.com/maps?q=13.7131282,100.5940319",
+        "apple_maps": "https://maps.apple.com/?ll=13.7131282,100.5940319",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5844755,
+          13.7151879
+        ]
+      },
+      "properties": {
+        "name": "Pastalicious, Fresh Pasta & Steaks",
+        "address": "67/2 Sukhumvit 42, Khwaeng Phra Khanong, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Exceptionnel pâtes maison et steak vrmt banger de fou ",
+        "google_maps": "https://www.google.com/maps?q=13.7151879,100.5844755",
+        "apple_maps": "https://maps.apple.com/?ll=13.7151879,100.5844755",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.572,
+          13.728159
+        ]
+      },
+      "properties": {
+        "name": "Suk Sarrn Massage & Spa Sukhumvit 28 - Phrom Phong",
+        "address": "Rama 1 Road, Pathum Wan, Bangkok, 10330 Thailande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Beauty & Wellness",
+            "color": "#9005f0"
+          }
+        ],
+        "comment": "Legit massage place opened til 4am, family friendly and good massages ",
+        "google_maps": "https://www.google.com/maps?q=13.728159,100.572",
+        "apple_maps": "https://maps.apple.com/?ll=13.728159,100.572",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.56501770019531,
+          13.732109069824219
+        ]
+      },
+      "properties": {
+        "name": "Four Twenty Cannabis Dispensary - The Loft Sukhumvit 22",
+        "address": "Sukhumvit Alley 22, Khlong Toei, Bangkok, Thaïlande",
+        "category": "bar",
+        "tags": [
+          {
+            "name": "Coworking",
+            "color": "#5eb5ff"
+          }
+        ],
+        "comment": "Coffee shop 24/24 hyper cosy pour bosser la nuit y’a peu de monde vers 2-3h. Écouteurs réduction de bruits et ça bosse bien ",
+        "google_maps": "https://www.google.com/maps?q=13.732109069824219,100.56501770019531",
+        "apple_maps": "https://maps.apple.com/?ll=13.732109069824219,100.56501770019531",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5089791,
+          13.7373132
+        ]
+      },
+      "properties": {
+        "name": "Song Wat Street Art",
+        "address": "Song Wat Road, Samphanthawong, Bangkok, Thaïlande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Street/neighborhood",
+            "color": "#3954e5"
+          }
+        ],
+        "comment": "Rue super sympa aux abords de Chinatown, je ne connais pas le truc Street Art en particulier, mais ce coin-là. En tout cas il y a une rue super sympa avec les petites lanternes, tout le long de la rue.",
+        "google_maps": "https://www.google.com/maps?q=13.7373132,100.5089791",
+        "apple_maps": "https://maps.apple.com/?ll=13.7373132,100.5089791",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5277034,
+          13.7222293
+        ]
+      },
+      "properties": {
+        "name": "(Not Just) Another Cup",
+        "address": "Sathon Nuea Rd - Soi Sathon 10, Khwaeng Silom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          },
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Enregistré avant de goûter donc jsp si c bon mais très joli lieux, le menu me plaît (brunch, pâtes, pâtisseries etc, jus) \n\nCher mais a l’air d’une bonne adresse ",
+        "google_maps": "https://www.google.com/maps?q=13.7222293,100.5277034",
+        "apple_maps": "https://maps.apple.com/?ll=13.7222293,100.5277034",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9679554,
+          18.7985929
+        ]
+      },
+      "properties": {
+        "name": "TERROIR.CNX",
+        "address": "QXX9+C5P ตำบลสุเทพ อำเภอเมืองเชียงใหม่ เชียงใหม่ 50200, Thailand",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Très bon café petite terrasse sympa (toilettes extérieures accessibles même sans être client, bon à savoir quand on se balade à nommman)",
+        "google_maps": "https://www.google.com/maps?q=18.7985929,98.9679554",
+        "apple_maps": "https://maps.apple.com/?ll=18.7985929,98.9679554",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9689466,
+          18.7985172
+        ]
+      },
+      "properties": {
+        "name": "Garden Grove",
+        "address": "Nimmana Haeminda Road Lane 5, Suthep, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellentes pizzas !! Pâte au levain vraiment banger \n\nTiramisu très bon aussi \n\nMeilleures pizza de Chiang mai for sure ",
+        "google_maps": "https://www.google.com/maps?q=18.7985172,98.9689466",
+        "apple_maps": "https://maps.apple.com/?ll=18.7985172,98.9689466",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9889972,
+          18.789338
+        ]
+      },
+      "properties": {
+        "name": "Shu Homemade",
+        "address": "4/1 ซอย 12, ถนนพระปกเกล้า, ตำบลศรีภูมิ อำเภอเมือง, ตำบลศรีภูมิ อำเภอเมืองเชียงใหม่ เชียงใหม่ 50200, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Restaurant de pâtes dans old Town, à l’air vrmt pas mal et mimi ",
+        "google_maps": "https://www.google.com/maps?q=18.789338,98.9889972",
+        "apple_maps": "https://maps.apple.com/?ll=18.789338,98.9889972",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9658116,
+          18.7958248
+        ]
+      },
+      "properties": {
+        "name": "Thai Halal & Vegan มรกฎ More rar kot",
+        "address": "Nimmanahaeminda Road, Suthep, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellent et halal + y’a des fresh coconuts. Voir screenshot Google Maps car c pas au bon endroit ",
+        "google_maps": "https://www.google.com/maps?q=18.7958248,98.9658116",
+        "apple_maps": "https://maps.apple.com/?ll=18.7958248,98.9658116",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9638355,
+          18.8035281
+        ]
+      },
+      "properties": {
+        "name": "USA STEAK99",
+        "address": "ช้างเผือก Huay Kaew Road, Chang Phueak, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Bonne adresse pour viande \nCher pour la Thaïlande mais quand envie de grillade ça fait plaisir ! \n\nFilet mignon wagyu à 750 baht avec 2 sides, c’était délicieux ! ",
+        "google_maps": "https://www.google.com/maps?q=18.8035281,98.9638355",
+        "apple_maps": "https://maps.apple.com/?ll=18.8035281,98.9638355",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.56377410888672,
+          -25.274736404418945
+        ]
+      },
+      "properties": {
+        "name": "La Galette",
+        "address": "Coronel Alcides Basualdo 305, Asunción, Paraguay",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Petite crêperie/boulangerie \n\nDans un bon quartier sympa pour se poser mais franchement pas les meilleurs produits et pas le plus confort pour travailler ",
+        "google_maps": "https://www.google.com/maps?q=-25.274736404418945,-57.56377410888672",
+        "apple_maps": "https://maps.apple.com/?ll=-25.274736404418945,-57.56377410888672",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.56601333618164,
+          -25.281803131103516
+        ]
+      },
+      "properties": {
+        "name": "Restaurante OBDULIO",
+        "address": "Profesora Delia Frutos de González, Asunción, Paraguay",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Pas goûté leur viande mais les prix sont corrects et ils font du saumon grillé qui est très bon quand on veut varier ",
+        "google_maps": "https://www.google.com/maps?q=-25.281803131103516,-57.56601333618164",
+        "apple_maps": "https://maps.apple.com/?ll=-25.281803131103516,-57.56601333618164",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.567020416259766,
+          -25.280309677124023
+        ]
+      },
+      "properties": {
+        "name": "Houze Stay & Residences By AVA",
+        "address": "Doctor Cirilo Cáceres Zorrilla, Asunción, Paraguay",
+        "category": "lodging",
+        "tags": [
+          {
+            "name": "Hotel",
+            "color": "#c17bff"
+          }
+        ],
+        "comment": "Très bonne résidence sécurisée avec une piscine rooftop, espaces bbq à réserver en haut et des appartements modernes avec balcon\n\nSalle de sport aussi dans l’immeuble mais franchement pas facile de faire une séance il y’a pas grand chose, priviliegier le smart fit de shopping del sol a 2 minutes à pieds ",
+        "google_maps": "https://www.google.com/maps?q=-25.280309677124023,-57.567020416259766",
+        "apple_maps": "https://maps.apple.com/?ll=-25.280309677124023,-57.567020416259766",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.563687,
+          -25.280926
+        ]
+      },
+      "properties": {
+        "name": "Musiu",
+        "address": "Narciso Colman, Asunción, Paraguay",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellente adresse pour dîner quand on se lasse un peu de manger que de la viande \n\nIls ont des bonnes pâtes, risotto etc \n\nServeuses sympas mais comme partout dans cette ville j’ai envie de dire",
+        "google_maps": "https://www.google.com/maps?q=-25.280926,-57.563687",
+        "apple_maps": "https://maps.apple.com/?ll=-25.280926,-57.563687",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.56734,
+          -25.28393
+        ]
+      },
+      "properties": {
+        "name": "La Cabrera- Shopping del Sol",
+        "address": "Avenida Aviadores del Chaco, Asunción, Paraguay",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellente viande avec assortiment d’accompagnements \n\nIdéal en groupe ou à plusieurs, pas forcément tout seul car ils servent des gros morceaux donc seul ça revient plus cher qu’à Alma par exemple, mais excellente adresse tout de même \n\nService excellent \n\nPossibilité de manger en terrasse au dos de shopping del sol \n\nTrès agréable jour comme nuit ",
+        "google_maps": "https://www.google.com/maps?q=-25.28393,-57.56734",
+        "apple_maps": "https://maps.apple.com/?ll=-25.28393,-57.56734",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.5672721862793,
+          -25.280729293823242
+        ]
+      },
+      "properties": {
+        "name": "Matcha Mia",
+        "address": "Doctor Cirilo Cáceres Zorrilla, Asunción, Paraguay",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "Excellent breakfast/brunch/gouter\n\nExcellent Matcha de haut niveau (rare) \n\nBon café \n\nPlat sain et cool : Huevos Revultos con pan de campo ",
+        "google_maps": "https://www.google.com/maps?q=-25.280729293823242,-57.5672721862793",
+        "apple_maps": "https://maps.apple.com/?ll=-25.280729293823242,-57.5672721862793",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.56499481201172,
+          -25.269041061401367
+        ]
+      },
+      "properties": {
+        "name": "Lá Nutry",
+        "address": "Profesor Ingeniero Francisco Fernández, Asunción, Paraguay",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Un peu overpriced mais excellents plats et joli petit café avec terrasse extérieure ",
+        "google_maps": "https://www.google.com/maps?q=-25.269041061401367,-57.56499481201172",
+        "apple_maps": "https://maps.apple.com/?ll=-25.269041061401367,-57.56499481201172",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.56605270000001,
+          -25.2804554
+        ]
+      },
+      "properties": {
+        "name": "Alma Cocina Con Fuegos",
+        "address": "Prof Emiliano Gomez Rios 1085, Asunción, Paraguay",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellent restaurant et service, bien tout seul comme en date comme en équipe\n\nJe recommande le morceau Ujo de Bife qui est exceptionnel et coûte moins de 10€ \n\nPurée de patate ou de manioc en accompagnement \n\nOuvert jusqu’à minuit et accepte les gens quasi jusqu’à 23h30 ",
+        "google_maps": "https://www.google.com/maps?q=-25.2804554,-57.56605270000001",
+        "apple_maps": "https://maps.apple.com/?ll=-25.2804554,-57.56605270000001",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.87494,
+          43.60946
+        ]
+      },
+      "properties": {
+        "name": "FABIANO Focaccia",
+        "address": "18 Rue Saint-Guilhem, 34000 Montpellier, France",
+        "category": "bakery",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          }
+        ],
+        "comment": "Magnifique sandwich focaccia, une option au bœuf , produits frais ",
+        "google_maps": "https://www.google.com/maps?q=43.60946,3.87494",
+        "apple_maps": "https://maps.apple.com/?ll=43.60946,3.87494",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8735806941986084,
+          43.60886001586914
+        ]
+      },
+      "properties": {
+        "name": "ŌME",
+        "address": "56 Rue Saint-Guilhem, 34000 Montpellier, France",
+        "category": "supermarket",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Café d’exception à Montpellier et leur chocolat est aussi exceptionnel\n\nMeilleur café on dirait les cafés de chiang mai ",
+        "google_maps": "https://www.google.com/maps?q=43.60886001586914,3.8735806941986084",
+        "apple_maps": "https://maps.apple.com/?ll=43.60886001586914,3.8735806941986084",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6097392,
+          41.1485681
+        ]
+      },
+      "properties": {
+        "name": "GLAD - Chocolate Lab & Store",
+        "address": "R. António Bessa Leite 1468 Loja 14, 4150-074 Porto, Portugal",
+        "category": "shopping",
+        "tags": [
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Café délicieux, chocolat aussi, pas goûté les pâtisseries mais ça a l’air bon, très bonne adresse ",
+        "google_maps": "https://www.google.com/maps?q=41.1485681,-8.6097392",
+        "apple_maps": "https://maps.apple.com/?ll=41.1485681,-8.6097392",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.614492199999999,
+          41.1429302
+        ]
+      },
+      "properties": {
+        "name": "Prégar",
+        "address": "Largo de São Domingos 96, 4050-545 Porto, Portugal",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Sandwich avec des vrais morceaux de bœuf, absolument délicieux et pas cher 10€80 le sandwich, banger de fou ",
+        "google_maps": "https://www.google.com/maps?q=41.1429302,-8.614492199999999",
+        "apple_maps": "https://maps.apple.com/?ll=41.1429302,-8.614492199999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4227967,
+          48.8458751
+        ]
+      },
+      "properties": {
+        "name": "Au Bol De Riz",
+        "address": "87 Avenue de Paris, 94160 Saint-Mandé, France",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Très bon plats, poulet grillé à la citronnelle excellent et riz gluant à la mangue excellent. Un peu cher mais très bon ",
+        "google_maps": "https://www.google.com/maps?q=48.8458751,2.4227967",
+        "apple_maps": "https://maps.apple.com/?ll=48.8458751,2.4227967",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3805716,
+          48.8455863
+        ]
+      },
+      "properties": {
+        "name": "Boulangerie Rémy",
+        "address": "127 Rue de Charenton, 75012 Paris, France",
+        "category": "supermarket",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          },
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          }
+        ],
+        "comment": "Délicieuses pâtisseries et café ! ",
+        "google_maps": "https://www.google.com/maps?q=48.8455863,2.3805716",
+        "apple_maps": "https://maps.apple.com/?ll=48.8455863,2.3805716",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.17534255981445,
+          25.098785400390625
+        ]
+      },
+      "properties": {
+        "name": "Meat and Mackerel by Calicut Paragon",
+        "address": "شارع النهار 2 11, دبي, الإمارات العربية المتحدة",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Énorme banger, tous les plats étaient délicieux, jus aussi et a des prix très raisonnables (avec nizam et Cindy)",
+        "google_maps": "https://www.google.com/maps?q=25.098785400390625,55.17534255981445",
+        "apple_maps": "https://maps.apple.com/?ll=25.098785400390625,55.17534255981445",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.26244,
+          22.7084
+        ]
+      },
+      "properties": {
+        "name": "Longgang Xinghe COCO Park Bona International Cineplex",
+        "address": "Ainan Road, District de Longgang, Shenzhen, Guangdong, Chine",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          },
+          {
+            "name": "Shopping",
+            "color": "#ff7aa5"
+          }
+        ],
+        "comment": "Super mall avec des très bons restaus, un peu extérieur sonc très sympa pour marcher ",
+        "google_maps": "https://www.google.com/maps?q=22.7084,114.26244",
+        "apple_maps": "https://maps.apple.com/?ll=22.7084,114.26244",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9788147,
+          18.8061835
+        ]
+      },
+      "properties": {
+        "name": "Goodneighbor Cafe",
+        "address": "Soi. Ban Pae, Chang Phueak, Muang, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Excellent breakfast place, sourdough bread, good coffee and fruit bowls as well (didn’t try fruit bowls) ",
+        "google_maps": "https://www.google.com/maps?q=18.8061835,98.9788147",
+        "apple_maps": "https://maps.apple.com/?ll=18.8061835,98.9788147",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.91901519999999,
+          18.731278
+        ]
+      },
+      "properties": {
+        "name": "Organic Health Food Store Chiangmai , Macrobiotic World",
+        "address": "Nong Khwai, Hang Dong, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "Good to stop for coconuts or cake, they also serve food but didn’t try it",
+        "google_maps": "https://www.google.com/maps?q=18.731278,98.91901519999999",
+        "apple_maps": "https://maps.apple.com/?ll=18.731278,98.91901519999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.90473937988281,
+          18.724693298339844
+        ]
+      },
+      "properties": {
+        "name": "Wild Thyme by Butterhead",
+        "address": "Nam Phrae, Hang Dong, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          }
+        ],
+        "comment": "Délice burger ",
+        "google_maps": "https://www.google.com/maps?q=18.724693298339844,98.90473937988281",
+        "apple_maps": "https://maps.apple.com/?ll=18.724693298339844,98.90473937988281",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.88144179999999,
+          18.7278687
+        ]
+      },
+      "properties": {
+        "name": "The Heritage House & Garden",
+        "address": "120 Moo 11, T, ตำบล น้ำแพร่ อำเภอ หางดง เชียงใหม่ 50230, Thaïlande",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Magnifique lieu de mariage avec un bon café ",
+        "google_maps": "https://www.google.com/maps?q=18.7278687,98.88144179999999",
+        "apple_maps": "https://maps.apple.com/?ll=18.7278687,98.88144179999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9649024,
+          19.3678141
+        ]
+      },
+      "properties": {
+        "name": "TATA Chiang Dao Cafe, Restaurant, and Farm",
+        "address": "Chiang Dao, District de Chiang Dao, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Beautiful views ",
+        "google_maps": "https://www.google.com/maps?q=19.3678141,98.9649024",
+        "apple_maps": "https://maps.apple.com/?ll=19.3678141,98.9649024",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.98579,
+          18.78941
+        ]
+      },
+      "properties": {
+        "name": "Khampanna Café resort & Nature café",
+        "address": "หมู่ 3 Chiang Dao, District de Chiang Dao, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "Didn’t try food but coffee is nice ",
+        "google_maps": "https://www.google.com/maps?q=18.78941,98.98579",
+        "apple_maps": "https://maps.apple.com/?ll=18.78941,98.98579",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.99345,
+          18.785744
+        ]
+      },
+      "properties": {
+        "name": "Mr Pop Chiang Mai",
+        "address": "Sridonchai Road, Chang Khlan, Chiang Mai, 50100 Thailande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Motorbike rental",
+            "color": "#ed1c21"
+          }
+        ],
+        "comment": "THE BEST for big bike rentals, Good for renting big bikes and big scooters short term, too expensive for long term \n\nTransalp 750 is phenomenal but 100€ day. NX500 or cb500 good alternatives for half the price ",
+        "google_maps": "https://www.google.com/maps?q=18.785744,98.99345",
+        "apple_maps": "https://maps.apple.com/?ll=18.785744,98.99345",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9913101196289,
+          18.790164947509766
+        ]
+      },
+      "properties": {
+        "name": "The Little Sunday Café - Breakfast & Brunch",
+        "address": "PraPokKlao Soi 5 Si Phum, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Café",
+            "color": "#e030bc"
+          }
+        ],
+        "comment": "",
+        "google_maps": "https://www.google.com/maps?q=18.790164947509766,98.9913101196289",
+        "apple_maps": "https://maps.apple.com/?ll=18.790164947509766,98.9913101196289",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4955741,
+          13.7603838
+        ]
+      },
+      "properties": {
+        "name": "Coconut Culture Bangkok",
+        "address": "100/6 Thanon Phra Athit, Chanasongkram, Khet Phra Nakhon, Krung Thep Maha Nakhon 10200, Thaïlande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Glaces de zinzin à base de lait de coco, goûts uniques etc vraiment très bon ",
+        "google_maps": "https://www.google.com/maps?q=13.7603838,100.4955741",
+        "apple_maps": "https://maps.apple.com/?ll=13.7603838,100.4955741",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.96645,
+          18.79784
+        ]
+      },
+      "properties": {
+        "name": "RUK MUANG THAI BISTRO",
+        "address": "Nimmanhaemin Road, Muthi 8, Suthep, Chiang Mai, 50200 Thailande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Bon restau thaï ouvert jusqu’à minuit ",
+        "google_maps": "https://www.google.com/maps?q=18.79784,98.96645",
+        "apple_maps": "https://maps.apple.com/?ll=18.79784,98.96645",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.56533932685852,
+          13.73165716302602
+        ]
+      },
+      "properties": {
+        "name": "UC Money Exchange",
+        "address": "Sukhumvit Alley 22, Khlong Tan, Khlong Toei, Bangkok, Thaïlande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Exchange/Banking",
+            "color": "#ed4785"
+          }
+        ],
+        "comment": "Excellent exchange, le meilleur taux que j’ai trouve même si ça a l’air un peu fumé comme endroit ",
+        "google_maps": "https://www.google.com/maps?q=13.73165716302602,100.56533932685852",
+        "apple_maps": "https://maps.apple.com/?ll=13.73165716302602,100.56533932685852",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5450772,
+          13.7199897
+        ]
+      },
+      "properties": {
+        "name": "Fran's",
+        "address": "Thung Maha Mek, Sathon, Bangkok 10120 58, แขวง ทุ่งมหาเมฆ เขต สาทร กรุงเทพมหานคร 10120, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "Sympa pour prendre un café, mega cher mais bon c’est le quartier. Jus d’orange pas fou, pas goûté la nourriture, café bon",
+        "google_maps": "https://www.google.com/maps?q=13.7199897,100.5450772",
+        "apple_maps": "https://maps.apple.com/?ll=13.7199897,100.5450772",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2745,
+          25.17819
+        ]
+      },
+      "properties": {
+        "name": "The First Collection Business Bay",
+        "address": "شارع 7 57a, دبي, الإمارات العربية المتحدة",
+        "category": "lodging",
+        "tags": [
+          {
+            "name": "Hotel",
+            "color": "#c17bff"
+          }
+        ],
+        "comment": "Nice hotel in business bay",
+        "google_maps": "https://www.google.com/maps?q=25.17819,55.2745",
+        "apple_maps": "https://maps.apple.com/?ll=25.17819,55.2745",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.270172119140625,
+          25.196067810058594
+        ]
+      },
+      "properties": {
+        "name": "Green Parking Dubai Opera",
+        "address": "شارع الجدي 6-10, دبي, الإمارات العربية المتحدة",
+        "category": "parking",
+        "tags": [
+          {
+            "name": "Parking",
+            "color": "#38d23a"
+          }
+        ],
+        "comment": "Parking gratuit proche burj",
+        "google_maps": "https://www.google.com/maps?q=25.196067810058594,55.270172119140625",
+        "apple_maps": "https://maps.apple.com/?ll=25.196067810058594,55.270172119140625",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.256776,
+          25.17453699999999
+        ]
+      },
+      "properties": {
+        "name": "Afghan Khorasan Kabab",
+        "address": "شارع الخيل الأول 5/1, دبي, الإمارات العربية المتحدة",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "",
+        "google_maps": "https://www.google.com/maps?q=25.17453699999999,55.256776",
+        "apple_maps": "https://maps.apple.com/?ll=25.17453699999999,55.256776",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.31179,
+          25.25644
+        ]
+      },
+      "properties": {
+        "name": "SOL Sky Pool & Restaurant",
+        "address": "شارع السيف 3/2, دبي, الإمارات العربية المتحدة",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Sunset",
+            "color": "#a216d9"
+          },
+          {
+            "name": "Rooftop",
+            "color": "#962dde"
+          }
+        ],
+        "comment": "Bête de rooftop pour coucher de soleil, jus à 25 aed burgers à 60 aed, house music ",
+        "google_maps": "https://www.google.com/maps?q=25.25644,55.31179",
+        "apple_maps": "https://maps.apple.com/?ll=25.25644,55.31179",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.27700729999999,
+          25.2366388
+        ]
+      },
+      "properties": {
+        "name": "Al Mallah",
+        "address": "6b شارع 35, دبي, الإمارات العربية المتحدة",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Exceptionnel grillades pas cher et délicieux ",
+        "google_maps": "https://www.google.com/maps?q=25.2366388,55.27700729999999",
+        "apple_maps": "https://maps.apple.com/?ll=25.2366388,55.27700729999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9696809,
+          18.7938965
+        ]
+      },
+      "properties": {
+        "name": "High Town Cannabis & Grower Community ( ร้านกัญชาเชียงใหม่ cannabis shop )",
+        "address": "ซอยจำปี Suthep, เมือง Province de Chiang Mai, Thaïlande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "Ouvert 24/24, c’est vraiment la maison on peut se poser la bas quand on veut sur la terrasse, même une play 5 a l’étage \n\nLes employés sont super def tout le temps donc faut pas être pressé mais c’est vraiment des bons ",
+        "google_maps": "https://www.google.com/maps?q=18.7938965,98.9696809",
+        "apple_maps": "https://maps.apple.com/?ll=18.7938965,98.9696809",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.572966,
+          13.7365215
+        ]
+      },
+      "properties": {
+        "name": "Tiengna Viennoiserie",
+        "address": "Soi Phrom Si 1, Khlong Tan Nuea, Watthana, Bangkok, Thaïlande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          }
+        ],
+        "comment": "Bonne adresse pour manger des viennoiseries et des plats intéressants à base de viennoiseries. C’est pas la france mais c’est très bon et ils ont du bon café ! \n\nJ’ai goûté un genre de croissant grillé avec bœuf avocat, intéressant ",
+        "google_maps": "https://www.google.com/maps?q=13.7365215,100.572966",
+        "apple_maps": "https://maps.apple.com/?ll=13.7365215,100.572966",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.15666,
+          -8.67569
+        ]
+      },
+      "properties": {
+        "name": "Felicia Spa",
+        "address": "Jalan Petitenget 75, Kerobokan Kelod Kel., Kuta Utara, Badung, 80365, Indonesia (Indonesie), Kerobokan Kelod Kel., Kuta Utara, Badung, 80365, Indonesia",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Beauty & Wellness",
+            "color": "#9005f0"
+          }
+        ],
+        "comment": "Un des meilleurs lieux de massages dans le coin, ouvert jusqu’à tard, pas besoin de rendez vous et toujours quelqu’un pour s’occuper de vous immédiatement\n\nLes masseuses et la dame de l’accueil sont super gentilles \n\nExcellent massage à chaque fois pour pas cher  ",
+        "google_maps": "https://www.google.com/maps?q=-8.67569,115.15666",
+        "apple_maps": "https://maps.apple.com/?ll=-8.67569,115.15666",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4473597,
+          43.60729
+        ]
+      },
+      "properties": {
+        "name": "Meet the Meat",
+        "address": "14 Boulevard de Strasbourg, 31000 Toulouse, France",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Banger absolu leur entrecôte est excellente, gratin dauphinois ou frites maison excellentes aussi avec une sauce roquefort maison\n\nExcellente adresse pour s’envoyer une bonne entrecôte ",
+        "google_maps": "https://www.google.com/maps?q=43.60729,1.4473597",
+        "apple_maps": "https://maps.apple.com/?ll=43.60729,1.4473597",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.03029099999999,
+          18.7846153
+        ]
+      },
+      "properties": {
+        "name": "Blacktown Barber",
+        "address": "Q2MJ+R4V, Nong Pa Khrang, Mueang Chiang Mai, Province de Chiang Mai 50000, Thaïlande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Barber",
+            "color": "#cd6e14"
+          }
+        ],
+        "comment": "",
+        "google_maps": "https://www.google.com/maps?q=18.7846153,99.03029099999999",
+        "apple_maps": "https://maps.apple.com/?ll=18.7846153,99.03029099999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.57158660888672,
+          13.735940933227539
+        ]
+      },
+      "properties": {
+        "name": "Shama Luxe Sukhumvit Bangkok",
+        "address": "ซอย สุขุมวิท 49/11 Khlong Tan Nuea, Watthana, Bangkok, Thaïlande",
+        "category": "lodging",
+        "tags": [
+          {
+            "name": "Hotel",
+            "color": "#c17bff"
+          }
+        ],
+        "comment": "Excellent hôtel, testé en fin décembre. Personne a la piscine le matin donc quasiment piscine privée, piscine très propre et jolie\n\n\nChambre avec balcon (upgrade) et staff excellent. \n\nLate checkout possible si chambre dispo, on a payé 1500 baht pour un late checkout jusqu’à 20h",
+        "google_maps": "https://www.google.com/maps?q=13.735940933227539,100.57158660888672",
+        "apple_maps": "https://maps.apple.com/?ll=13.735940933227539,100.57158660888672",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.94765679999999,
+          18.7751611
+        ]
+      },
+      "properties": {
+        "name": "Adirak Pizza",
+        "address": "Suthep, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Pizza pesto tomate séchée vraiment excellente !! Par contre pas trop de choix car que du porc",
+        "google_maps": "https://www.google.com/maps?q=18.7751611,98.94765679999999",
+        "apple_maps": "https://maps.apple.com/?ll=18.7751611,98.94765679999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.96938050000001,
+          18.7973108
+        ]
+      },
+      "properties": {
+        "name": "Italics Restaurant",
+        "address": "Nimmana Haeminda Road Lane 9, Suthep, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Très classe et bons produits, mais j’ai été un peu écœure à la fin du repas alors qu’au why not j’en voulais encore. Bon restau pour un date ",
+        "google_maps": "https://www.google.com/maps?q=18.7973108,98.96938050000001",
+        "apple_maps": "https://maps.apple.com/?ll=18.7973108,98.96938050000001",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9678354,
+          18.7968641
+        ]
+      },
+      "properties": {
+        "name": "Why Not? Italian Restaurant & Wine bar",
+        "address": "Nimmana Haeminda Road Lane 11, Suthep, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "bar",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellent italien, pâtes au saumon délicieuses et bruschetta aussi. Les pizzas sont mid par contre. Service excellent haut niveau, prix raisonnable de fou pour un italien. Good place for a date ",
+        "google_maps": "https://www.google.com/maps?q=18.7968641,98.9678354",
+        "apple_maps": "https://maps.apple.com/?ll=18.7968641,98.9678354",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.96955,
+          18.84635
+        ]
+      },
+      "properties": {
+        "name": "OtW.cnx",
+        "address": "Don Kaeo, Mae Rim, Province de Chiang Mai, Thaïlande",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          }
+        ],
+        "comment": "Excellent café et croffle, sur le bord de l’autoroute un peu loin de la ville mais idéal quand on va ou rentre de Maé rim ",
+        "google_maps": "https://www.google.com/maps?q=18.84635,98.96955",
+        "apple_maps": "https://maps.apple.com/?ll=18.84635,98.96955",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.99428429999999,
+          18.7764753
+        ]
+      },
+      "properties": {
+        "name": "Big Boy - Big Bike Rental- 摩托车租赁- รถมอเตอร์ไซด์ขนาดใหญ่ให้เช่าในเชียงใหม่",
+        "address": "3 1 Kampangdin Rd, Tambon Hai Ya, Amphoe Mueang Chiang Mai, Chang Wat Chiang Mai 50100, Thaïlande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Motorbike rental",
+            "color": "#ed1c21"
+          }
+        ],
+        "comment": "Have big bikes and scooters, very honest doesn’t try to screw you over, doesn’t keep your passport and deducts the prices of your long term rental when renting big bikes.\n\nIls ont aussi un africa twin a 1500thb par jour mais jamais testé \n\nHighly recommend their Triumph Tiger 650 but the mirrors are dog shit ",
+        "google_maps": "https://www.google.com/maps?q=18.7764753,98.99428429999999",
+        "apple_maps": "https://maps.apple.com/?ll=18.7764753,98.99428429999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9546081,
+          18.7717287
+        ]
+      },
+      "properties": {
+        "name": "Sun to the moon cafe",
+        "address": "หมู่บ้าน highland view place ถนน คลองชลประทาน Suthep, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Cool place, owner is nice and food is good (went multiple times). Good for high protein. Good coffee and beautiful dog ",
+        "google_maps": "https://www.google.com/maps?q=18.7717287,98.9546081",
+        "apple_maps": "https://maps.apple.com/?ll=18.7717287,98.9546081",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9957904,
+          18.79225
+        ]
+      },
+      "properties": {
+        "name": "Mitte Mitte - Cafe & Brunch",
+        "address": "Sithiwongse Road, Chang Moi Sub-district, Mueang Chiang Mai, Province de Chiang Mai, Thaïlande",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "",
+        "google_maps": "https://www.google.com/maps?q=18.79225,98.9957904",
+        "apple_maps": "https://maps.apple.com/?ll=18.79225,98.9957904",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5250543,
+          13.7280254
+        ]
+      },
+      "properties": {
+        "name": "The High Rooftop Cannabis Dispensary & Weed Shop",
+        "address": "Surawong Road, Khwaeng Si Phraya, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thaïlande",
+        "category": "shopping",
+        "tags": [
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "",
+        "google_maps": "https://www.google.com/maps?q=13.7280254,100.5250543",
+        "apple_maps": "https://maps.apple.com/?ll=13.7280254,100.5250543",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5231242,
+          13.725586
+        ]
+      },
+      "properties": {
+        "name": "Habibi Restaurant Halal Food",
+        "address": "Shop, 47 ซอย สีลม 20 Surawong, เขตบางรัก กรุงเทพมหานคร 10500, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "La frappe de fou !! Grillades vraiment bonnes et service excellent aussi, pas cher, très bonne adresse qui sert aussi des plats indiens il me semble ",
+        "google_maps": "https://www.google.com/maps?q=13.725586,100.5231242",
+        "apple_maps": "https://maps.apple.com/?ll=13.725586,100.5231242",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.565144,
+          13.733077
+        ]
+      },
+      "properties": {
+        "name": "Amritsr Restaurant Sukhumvit Soi 22 - IndianRestaurant in Bangkok",
+        "address": "Sukhumvit Alley 22, Khlong Toei, Bangkok, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Le même a sukhumvit soi 11, très bon même si dark et ouvert jusqu’a 4h du mat ",
+        "google_maps": "https://www.google.com/maps?q=13.733077,100.565144",
+        "apple_maps": "https://maps.apple.com/?ll=13.733077,100.565144",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.2932407,
+          7.828057299999999
+        ]
+      },
+      "properties": {
+        "name": "A Blanket & A Pillow",
+        "address": "Karon, Muang, Province de Phuket, Thaïlande",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Sunset",
+            "color": "#a216d9"
+          }
+        ],
+        "comment": "",
+        "google_maps": "https://www.google.com/maps?q=7.828057299999999,98.2932407",
+        "apple_maps": "https://maps.apple.com/?ll=7.828057299999999,98.2932407",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.87702999999999,
+          18.7114763
+        ]
+      },
+      "properties": {
+        "name": "On The Rock @NamPhrae",
+        "address": "Nam Phrae, Hang Dong, Province de Chiang Mai, Thaïlande",
+        "category": "bar",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Sunset",
+            "color": "#a216d9"
+          }
+        ],
+        "comment": "",
+        "google_maps": "https://www.google.com/maps?q=18.7114763,98.87702999999999",
+        "apple_maps": "https://maps.apple.com/?ll=18.7114763,98.87702999999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5100506,
+          13.7262708
+        ]
+      },
+      "properties": {
+        "name": "NIKE ICON SIAM",
+        "address": "Icon Siam, 299Unit 215-216 Floor 2Charoen Nakhon RoadKhlong Ton SaiKhlong Sam, Bangkae Nuea Phasicharoen Bangkok Bangkok 10600",
+        "category": "shopping",
+        "tags": [
+          {
+            "name": "Shopping",
+            "color": "#ff7aa5"
+          }
+        ],
+        "comment": "Meilleur mall de Bangkok, il y’a de tout, luxe et normal, agréable de marcher dedans ",
+        "google_maps": "https://www.google.com/maps?q=13.7262708,100.5100506",
+        "apple_maps": "https://maps.apple.com/?ll=13.7262708,100.5100506",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9830325,
+          18.7883886
+        ]
+      },
+      "properties": {
+        "name": "Its Good Kitchen",
+        "address": "Si Phum, Mueang Chiang Mai District, Province de Chiang Mai 50200, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Extremely good Thai food at a Thai price. Love the panang chicken curry and they have fresh coconut ",
+        "google_maps": "https://www.google.com/maps?q=18.7883886,98.9830325",
+        "apple_maps": "https://maps.apple.com/?ll=18.7883886,98.9830325",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.94917749999999,
+          18.7764718
+        ]
+      },
+      "properties": {
+        "name": "Lamour Cafe",
+        "address": "8 ต Soi 8, Tambon Su Thep, Amphoe Mueang Chiang Mai, Chang Wat Chiang Mai 50200, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Not the best food but nice place for a date, decor outside is beautiful.",
+        "google_maps": "https://www.google.com/maps?q=18.7764718,98.94917749999999",
+        "apple_maps": "https://maps.apple.com/?ll=18.7764718,98.94917749999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9508006,
+          18.7791404
+        ]
+      },
+      "properties": {
+        "name": "Happy Hut ข้าวซอยไก่เชียงใหม่ ขนมเส้นเชียงใหม่",
+        "address": "182 หมู่ 5 Tambon Su Thep, เมือง Chang Wat Chiang Mai 50200, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "THE BEST Khao soi I ever had. Don’t think it can get better than this + it costs 50baht. \n\nOwners super friendly, the place wears its name like a glove, it is truly a happy hut.",
+        "google_maps": "https://www.google.com/maps?q=18.7791404,98.9508006",
+        "apple_maps": "https://maps.apple.com/?ll=18.7791404,98.9508006",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.94903,
+          18.77822
+        ]
+      },
+      "properties": {
+        "name": "Freshy Residence",
+        "address": "Suthep Road, Suthep, Muthi 8, CMI 50200, Thailande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Hotel",
+            "color": "#c17bff"
+          }
+        ],
+        "comment": "Reiz Residence. Super nice residence for long term stay. Expensive for chiang mai but worth it, large terrace, feels like home and staff super friendly.  ",
+        "google_maps": "https://www.google.com/maps?q=18.77822,98.94903",
+        "apple_maps": "https://maps.apple.com/?ll=18.77822,98.94903",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.247422,
+          16.0484862
+        ]
+      },
+      "properties": {
+        "name": "Bikini Bottom",
+        "address": "56 An Thượng 2, Bắc Mỹ An, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellent smashed burgers, pancakes, smoothie bowls and good coffee also. Kind of da nang’s woke place where all the expats go but it’s actually nice ",
+        "google_maps": "https://www.google.com/maps?q=16.0484862,108.247422",
+        "apple_maps": "https://maps.apple.com/?ll=16.0484862,108.247422",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.00564469999999,
+          18.7793692
+        ]
+      },
+      "properties": {
+        "name": "Nakara Jardin",
+        "address": "11 Soi 9, Charoenprathet Rd.,, T.Chang Klan, A.Muang, เชียงใหม่ 50100, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Bel endroit classe avec de très bon thes glacés et pâtisseries. Le meilleur fondant au chocolat que j’ai mangé de ma vie",
+        "google_maps": "https://www.google.com/maps?q=18.7793692,99.00564469999999",
+        "apple_maps": "https://maps.apple.com/?ll=18.7793692,99.00564469999999",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.14973449707031,
+          -8.672897338867188
+        ]
+      },
+      "properties": {
+        "name": "Unibowl",
+        "address": "Jalan Batu Belig Badung 80365 Indonesia",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellents poké bowls ",
+        "google_maps": "https://www.google.com/maps?q=-8.672897338867188,115.14973449707031",
+        "apple_maps": "https://maps.apple.com/?ll=-8.672897338867188,115.14973449707031",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.27809294281317,
+          7.9789764158878125
+        ]
+      },
+      "properties": {
+        "name": "Doob restaurant",
+        "address": "surin beach",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Beach club",
+            "color": "#9231ef"
+          }
+        ],
+        "comment": "Restaurant de plage sur surin beach, tout dernier stand tout au bout de la plage \n\nExcellent sandwichs, coco et mango sticky rice",
+        "google_maps": "https://www.google.com/maps?q=7.9789764158878125,98.27809294281317",
+        "apple_maps": "https://maps.apple.com/?ll=7.9789764158878125,98.27809294281317",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.27959,
+          7.93559
+        ]
+      },
+      "properties": {
+        "name": "Bonkuan View Restaurant",
+        "address": "Kammala, Kathu, Phuket 83150, Thailande",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Vue exceptionnel et coco fraiches ",
+        "google_maps": "https://www.google.com/maps?q=7.93559,98.27959",
+        "apple_maps": "https://maps.apple.com/?ll=7.93559,98.27959",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.16896057128906,
+          -8.663171768188477
+        ]
+      },
+      "properties": {
+        "name": "Umane",
+        "address": "Jalan Pengubengan Kauh, Kabupaten Badung, Bali, Indonesia",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Belle vue sur les champs de riz et sur un volcan au loin quand le ciel est dégagé \nPrix raisonnable et très bel endroit ",
+        "google_maps": "https://www.google.com/maps?q=-8.663171768188477,115.16896057128906",
+        "apple_maps": "https://maps.apple.com/?ll=-8.663171768188477,115.16896057128906",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.17717,
+          -8.67127
+        ]
+      },
+      "properties": {
+        "name": "Lusiana's Kitchen 0878-3888-8226 https://maps.app.goo.gl/daHjamPXsRRf5scr8?g_st=ic",
+        "address": "Jalan Taman Sari PCV, Gg. 9 No.1, Kerobokan Kelod, Kec. Kuta Utara, Kabupaten Badung, Bali 80117",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellente adresse italienne, pâtes faites maisons délicieuses et service coolos. Pas cher ",
+        "google_maps": "https://www.google.com/maps?q=-8.67127,115.17717",
+        "apple_maps": "https://maps.apple.com/?ll=-8.67127,115.17717",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2651789,
+          -8.5074196
+        ]
+      },
+      "properties": {
+        "name": "Fair Warung Balé - Fair Future Foundation",
+        "address": "Jalan Sriwedari 6, Taman Kaja, Ubud, Bali 80517, Indonésie",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "",
+        "google_maps": "https://www.google.com/maps?q=-8.5074196,115.2651789",
+        "apple_maps": "https://maps.apple.com/?ll=-8.5074196,115.2651789",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.17557525634766,
+          -8.722472190856934
+        ]
+      },
+      "properties": {
+        "name": "Don Juan Mexican Restaurant and Bar",
+        "address": "Jalan Pantai Kuta Kuta Badung 80361 Indonesia",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellent et pas cher\nFerme à 23h",
+        "google_maps": "https://www.google.com/maps?q=-8.722472190856934,115.17557525634766",
+        "apple_maps": "https://maps.apple.com/?ll=-8.722472190856934,115.17557525634766",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.18892,
+          -8.40578
+        ]
+      },
+      "properties": {
+        "name": "Sugarhead Bakehouse & Academy",
+        "address": "Tabanan 82181, Indonesie",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Superbe pâtisserie, sert aussi d’excellentes salades et œufs et plats sains etc … \n\nPrix très raisonnable\n\nOn peut aussi se poser pour travailler \n\nWrong address on the map, is right behind the kerobokan prison instead",
+        "google_maps": "https://www.google.com/maps?q=-8.40578,115.18892",
+        "apple_maps": "https://maps.apple.com/?ll=-8.40578,115.18892",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.16324,
+          -8.685123
+        ]
+      },
+      "properties": {
+        "name": "How I Met Coffee",
+        "address": "Kuta Badung 80361 Indonesia",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          }
+        ],
+        "comment": "Parfait pour une petite pause café proche du centre ville. Petit espace mais peu de monde donc assez de place pour se poser.\nCafé excellent, pas testé les croissants et les brunch mais ils en proposent aussi ",
+        "google_maps": "https://www.google.com/maps?q=-8.685123,115.16324",
+        "apple_maps": "https://maps.apple.com/?ll=-8.685123,115.16324",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2623623,
+          -8.5068544
+        ]
+      },
+      "properties": {
+        "name": "Titik dua hotel",
+        "address": "Ubud, Gianyar, Indonesia",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Hotel",
+            "color": "#c17bff"
+          }
+        ],
+        "comment": "Pas dispo sur mapstr mais taper titik dua ubud sur Google \n\nUn des meilleurs hôtels que j’ai fait, très bon concept et rapport qualité prix phénoménal ",
+        "google_maps": "https://www.google.com/maps?q=-8.5068544,115.2623623",
+        "apple_maps": "https://maps.apple.com/?ll=-8.5068544,115.2623623",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1480273,
+          -8.6550069
+        ]
+      },
+      "properties": {
+        "name": "On Waroeng",
+        "address": "Jalan Pantai Berawa No. 21, Pelambingan, Tibubeneng, Kuta Utara, Tibubeneng, Kuta Utara, Kabupaten Badung, Bali 80361, Indonésie",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          }
+        ],
+        "comment": "Excellent warung a berawa, nasi goreng delicieux et on peut manger comme des rois à deux pour 11/12€ (pour 2)",
+        "google_maps": "https://www.google.com/maps?q=-8.6550069,115.1480273",
+        "apple_maps": "https://maps.apple.com/?ll=-8.6550069,115.1480273",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1550409,
+          -8.8165605
+        ]
+      },
+      "properties": {
+        "name": "Tarabelle Donuts",
+        "address": "Denpasar, Jl. Raya Uluwatu No.77, Ungasan, Kuta Sel., Kabupaten Badung, Bali 80361, Indonesia",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellents burgers et frites faites maison.\nBonne option pour brunch (pas testé) \nDe la bonne nourriture pour pas cher et service très sympa, on y est allé plusieurs fois en l’espace de 2 jours à uluwatu ",
+        "google_maps": "https://www.google.com/maps?q=-8.8165605,115.1550409",
+        "apple_maps": "https://maps.apple.com/?ll=-8.8165605,115.1550409",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1447683,
+          -8.818937799999999
+        ]
+      },
+      "properties": {
+        "name": "Ayu's Food From The Heart",
+        "address": "Jl Kahuripan no 21 bukit ungasan, Pecatu, South Kuta, Badung Regency, Bali 80361, Indonesia",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellent petit restaurant au bord d’une petite route très calme. \nParfait quand on est de passage à uluwatu \n\nOn a testé les petits dej qui sont très très bon et jus detox également.\n\nCafé très bon aussi (pas machine mais bon)",
+        "google_maps": "https://www.google.com/maps?q=-8.818937799999999,115.1447683",
+        "apple_maps": "https://maps.apple.com/?ll=-8.818937799999999,115.1447683",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1476734,
+          -8.6560104
+        ]
+      },
+      "properties": {
+        "name": "Da Romeo Restaurant",
+        "address": "Jl. Pantai Berawa No.29, Tibubeneng, Kuta Utara, Kabupaten Badung, Bali 80361, Indonésie",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Restau italien délicieux et prix raisonnables, service excellent ",
+        "google_maps": "https://www.google.com/maps?q=-8.6560104,115.1476734",
+        "apple_maps": "https://maps.apple.com/?ll=-8.6560104,115.1476734",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2631497,
+          -8.521344599999999
+        ]
+      },
+      "properties": {
+        "name": "Soul Bites",
+        "address": "Jl. Raya Pengosekan, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Excellent brunch a ubud recommande à 100%. Service sympathique et place pour garer le scoot juste devant ",
+        "google_maps": "https://www.google.com/maps?q=-8.521344599999999,115.2631497",
+        "apple_maps": "https://maps.apple.com/?ll=-8.521344599999999,115.2631497",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.14022827148438,
+          -8.658154487609863
+        ]
+      },
+      "properties": {
+        "name": "Seven Barber",
+        "address": "Jalan Perancak, Badung 80365, Indonesie",
+        "category": "generic",
+        "tags": [
+          {
+            "name": "Beauty & Wellness",
+            "color": "#9005f0"
+          }
+        ],
+        "comment": "Excellent barber prix 80k idr (5€) très sympa et parle bien anglais",
+        "google_maps": "https://www.google.com/maps?q=-8.658154487609863,115.14022827148438",
+        "apple_maps": "https://maps.apple.com/?ll=-8.658154487609863,115.14022827148438",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1488219,
+          -8.6526751
+        ]
+      },
+      "properties": {
+        "name": "Warung Goúlhé",
+        "address": "Jl. Raya Pantai Berawa No.7A, Tibubeneng, Kuta Utara, Kabupaten Badung, Bali 80361, Indonésie",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Exceptionnel ! Brochettes de poulet, bœuf etc consistantes de ouf, que des produits frais et faits maison, excellente sélection de thés et desserts maisons",
+        "google_maps": "https://www.google.com/maps?q=-8.6526751,115.1488219",
+        "apple_maps": "https://maps.apple.com/?ll=-8.6526751,115.1488219",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.124844,
+          -8.654611
+        ]
+      },
+      "properties": {
+        "name": "La Brisa",
+        "address": "Jl. Pantai Batu Mejan Gg. La Brisa Echo Beach, Canggu, North Kuta, Badung Regency, Bali, Indonésie",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Beach club",
+            "color": "#9231ef"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "Recommandé par Yassin, on met de l’argent sur une carte pour rentrer et ça nous donne des crédits pour consoler nourriture cocktail. Ideal pour passer une après midi, piscine plage cocktails et nourriture",
+        "google_maps": "https://www.google.com/maps?q=-8.654611,115.124844",
+        "apple_maps": "https://maps.apple.com/?ll=-8.654611,115.124844",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.13536,
+          -8.6457
+        ]
+      },
+      "properties": {
+        "name": "Samm's Farm Coffee",
+        "address": "Jl. Canggu Padang Linjong No.58, Canggu, Kec. Kuta Utara, Kabupaten Badung, Bali 80351, Indonésie",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "Coffee heated and brewed in hot sand, might be the best coffee in Bali from what I’ve heard",
+        "google_maps": "https://www.google.com/maps?q=-8.6457,115.13536",
+        "apple_maps": "https://maps.apple.com/?ll=-8.6457,115.13536",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5675459,
+          13.7376844
+        ]
+      },
+      "properties": {
+        "name": "Cherry on Top Acai Bowls",
+        "address": "27/1 Soi Sukhumvit 33, Khwaeng Khlong Tan Nuea, Khet Watthana, Krung Thep Maha Nakhon 10110, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          }
+        ],
+        "comment": "Parfait pour petit dej, de très bons acai bowls. Prix 300 baht pour 2 acai. Ils avaient quasi rien d’autre par contre tout sold out : pas de café, matcha ou jus mais il y a un super café en face pour prendre à emporter et venir s’asseoir à l’acai. ",
+        "google_maps": "https://www.google.com/maps?q=13.7376844,100.5675459",
+        "apple_maps": "https://maps.apple.com/?ll=13.7376844,100.5675459",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5565736,
+          13.7431816
+        ]
+      },
+      "properties": {
+        "name": "BLAQ LYTE 11",
+        "address": "331 4 Sukhumvit Rd, Khwaeng Khlong Tan Nuea, Khet Watthana, Krung Thep Maha Nakhon 10110, Thaïlande",
+        "category": "bar",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Club",
+            "color": "#3e3fea"
+          }
+        ],
+        "comment": "Club qui a l’air bien fréquenté et pas d’ambiance bizarre comme la plus part des bars sur soi 11, ambiance hip hop",
+        "google_maps": "https://www.google.com/maps?q=13.7431816,100.5565736",
+        "apple_maps": "https://maps.apple.com/?ll=13.7431816,100.5565736",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5674871,
+          13.7376925
+        ]
+      },
+      "properties": {
+        "name": "Madbuns Burger",
+        "address": "27/1 Soi Sukhumvit 33, Khwaeng Khlong Tan Nuea, Khet Watthana, Krung Thep Maha Nakhon 10110, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Parfait pour un burger à emporter et pas cher, pas essayé mais bien noté ",
+        "google_maps": "https://www.google.com/maps?q=13.7376925,100.5674871",
+        "apple_maps": "https://maps.apple.com/?ll=13.7376925,100.5674871",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5282256,
+          13.7235439
+        ]
+      },
+      "properties": {
+        "name": "Ojo Bangkok",
+        "address": "114 Thanon Naradhiwat Rajanagarindra, Khwaeng Silom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "76e étage restaurant gastro prévoir MINIMUM 60€ par personne sans compter l’eau",
+        "google_maps": "https://www.google.com/maps?q=13.7235439,100.5282256",
+        "apple_maps": "https://maps.apple.com/?ll=13.7235439,100.5282256",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5604662,
+          13.7379219
+        ]
+      },
+      "properties": {
+        "name": "Terminal 21",
+        "address": "88 Soi Sukhumvit 19, Khwaeng Khlong Toei Nuea, Khet Thawi Watthana, Krung Thep Maha Nakhon 10110, Thaïlande",
+        "category": "shopping",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "Grand centre commercial avec 2 étages particulièrement intéressants : le 0 et le dernier.  Au 0 un genre de marché avec des stands de nourriture cuisinée à emporter, pas cher du tout et beaucoup de choses à goûter. Au dernier se trouve le food court Pier21 : plein de stands de restauration qui partagent une salle commune ",
+        "google_maps": "https://www.google.com/maps?q=13.7379219,100.5604662",
+        "apple_maps": "https://maps.apple.com/?ll=13.7379219,100.5604662",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4983039,
+          13.7585171
+        ]
+      },
+      "properties": {
+        "name": "RG420 Cannabis store (Khaosan)",
+        "address": "259 FL1 Thanon Khao San, Taladyod Khet Phra Nakhon, Krung Thep Maha Nakhon 10200, Thaïlande",
+        "category": "shopping",
+        "tags": [
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "Un des rares coffees ou on peut s’asseoir et fumer à l’intérieur",
+        "google_maps": "https://www.google.com/maps?q=13.7585171,100.4983039",
+        "apple_maps": "https://maps.apple.com/?ll=13.7585171,100.4983039",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4949823,
+          13.7621273
+        ]
+      },
+      "properties": {
+        "name": "Madame Musur",
+        "address": "Chakrabongse Rd, Phra Nakhon, Bangkok 10200, Thaïlande",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Très bon restaurant proche de khaosan road. Permet de s’écarter un peu de la folie pour aller manger au calme boire en terrasse. 15€ pour 2 nouilles poulet + brochettes satay + 2 coco",
+        "google_maps": "https://www.google.com/maps?q=13.7621273,100.4949823",
+        "apple_maps": "https://maps.apple.com/?ll=13.7621273,100.4949823",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.54166,
+          13.72467
+        ]
+      },
+      "properties": {
+        "name": "Moon bar",
+        "address": "Thung Maha Mek, Sathon, Bangkok 10120, Thailand",
+        "category": "bar",
+        "tags": [
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Hotel",
+            "color": "#c17bff"
+          }
+        ],
+        "comment": "Exceptionnel, hôtel extrêmement luxueux, service et accueil sympa. petit fond de jazz pour profiter de la vue sur tout Bangkok du 59e étage. Très cher : 2 cocktails et brochettes satay pour 44€",
+        "google_maps": "https://www.google.com/maps?q=13.72467,100.54166",
+        "apple_maps": "https://maps.apple.com/?ll=13.72467,100.54166",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5916674,
+          13.7302722
+        ]
+      },
+      "properties": {
+        "name": "BABYCCINO",
+        "address": "53 Ekkamai 12 Alley, เเขวง คลองตันเหนือ Khet Watthana, Krung Thep Maha Nakhon 10110, Thailand",
+        "category": "cafe",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Brunch",
+            "color": "#f716d7"
+          }
+        ],
+        "comment": "",
+        "google_maps": "https://www.google.com/maps?q=13.7302722,100.5916674",
+        "apple_maps": "https://maps.apple.com/?ll=13.7302722,100.5916674",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1499198,
+          -8.679457399999999
+        ]
+      },
+      "properties": {
+        "name": "Potato Head Beach Club",
+        "address": "Jl. Petitenget No.51B, Seminyak, Kec. Kuta Utara, Kabupaten Badung, Bali 80361, Indonésie",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "Beach club",
+            "color": "#9231ef"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          }
+        ],
+        "comment": "Très sympa pour boire un verre ou manger des snacks, musique un peu forte çà peut saouler au bout d’un moment mais il faut y aller au moins une fois pour voir. On peut rentrer gratuitement juste pour voir et repartir. Pour une  place vue mer sur la pelouse il faut dépenser au moins 1.5M idr  ",
+        "google_maps": "https://www.google.com/maps?q=-8.679457399999999,115.1499198",
+        "apple_maps": "https://maps.apple.com/?ll=-8.679457399999999,115.1499198",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1628709,
+          -8.6839514
+        ]
+      },
+      "properties": {
+        "name": "La Favela",
+        "address": "Jalan Kayu Aya No.177X, Kabupaten Badung, Bali, Indonésie",
+        "category": "restaurant",
+        "tags": [
+          {
+            "name": "To Try",
+            "color": "#5cff33"
+          },
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          },
+          {
+            "name": "Drinks",
+            "color": "#ceb84d"
+          },
+          {
+            "name": "Club",
+            "color": "#3e3fea"
+          }
+        ],
+        "comment": "Recommandé par Hugo",
+        "google_maps": "https://www.google.com/maps?q=-8.6839514,115.1628709",
+        "apple_maps": "https://maps.apple.com/?ll=-8.6839514,115.1628709",
+        "source": "mapstr_import",
+        "added_at": "2026-03-31"
+      }
+    }
+  ]
+}
