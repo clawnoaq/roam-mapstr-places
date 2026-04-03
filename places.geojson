@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "meta": {
-    "total": 113,
-    "last_updated": "2026-03-31",
+    "total": 114,
+    "last_updated": "2026-04-03",
     "description": "Ali's personal places — imported from Mapstr + added via Carlos"
   },
   "features": [
@@ -3190,6 +3190,31 @@
         "apple_maps": "https://maps.apple.com/?ll=-8.6839514,115.1628709",
         "source": "mapstr_import",
         "added_at": "2026-03-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.567226,
+          -25.282919
+        ]
+      },
+      "properties": {
+        "name": "Grosso Pizzeria",
+        "address": "Av. Aviadores del Chaco, Shopping del Sol, Asunción, Paraguay",
+        "categories": [
+          {
+            "name": "Restaurant",
+            "color": "#ff5161"
+          }
+        ],
+        "comment": "Meilleures pizzas d'Asunción selon Ali. Style napolitain, fine et bien garnie. Pizza poire-gorgonzola = 🔥. Top 50 pizzas d'Amérique Latine (@50toppizza). Note : 5/5.",
+        "google_maps": "https://www.google.com/maps?q=-25.282919,-57.567226",
+        "apple_maps": "https://maps.apple.com/?ll=-25.282919,-57.567226",
+        "source": "carlos_manual",
+        "added_at": "2026-04-03"
       }
     }
   ]
